@@ -65,6 +65,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.0",
+    "@portabletext/types": "^4.0.1",
     "@sanity/cli": "3.88.1-typegen-experimental.0",
     "@tailwindcss/postcss": "^4",
     "@types/jsonwebtoken": "^9.0.10",
